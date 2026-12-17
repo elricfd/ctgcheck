@@ -1,0 +1,123 @@
+{
+ "studies_with_results": 81514,
+ "studies_with_any_analysis": 27250,
+ "analyses_total": 332255,
+ "status_counts": {
+  "incomplete": 178020,
+  "checked": 128465,
+  "param_not_classified": 11042,
+  "ci_not_two_sided": 8974,
+  "noninferiority_or_equivalence": 4301,
+  "more_than_two_groups": 982,
+  "structural": 353,
+  "ci_level_odd": 94,
+  "unparsed": 24
+ },
+ "checked": 128465,
+ "checked_trials": 10023,
+ "excluded_from_headline": {
+  "rank_or_median": 3093,
+  "noninferiority_text": 565,
+  "multiplicity_text": 11334
+ },
+ "headline": 113844,
+ "headline_trials": 9283,
+ "tiers": {
+  "concordant": 99349,
+  "small_gap": 13347,
+  "flagged": 589,
+  "scale_label": 559
+ },
+ "flagged": 589,
+ "flagged_trials": 204,
+ "flag_pct": 0.5173746530339763,
+ "flag_ci": [
+  0.3216284186191476,
+  0.7686462644368375
+ ],
+ "trial_pct": 2.197565442206183,
+ "flagged_primary": 166,
+ "flagged_primary_trials": 86,
+ "flagged_decision": {
+  "agree": 232,
+  "ci_sig_p_not": 207,
+  "p_sig_ci_not": 149,
+  "boundary": 1
+ },
+ "flagged_gap_gt2": 162,
+ "diagnosis": {
+  "no_mechanical_explanation": 401,
+  "threshold_like_p": 162,
+  "sign_slip": 17,
+  "p_repeats_estimate_or_limit": 6,
+  "transformation_mentioned": 3
+ },
+ "threshold_like_share_all": 0.13283089139524262,
+ "threshold_like_share_flagged": 0.2869269949066214,
+ "flag_rate_threshold_like": 0.011175770400740644,
+ "flag_rate_not_threshold_like": 0.004254370859585503,
+ "sensitivity_pct": {
+  "gap_best>0.5": 1.1067776957942448,
+  "gap_best>1": 0.5173746530339763,
+  "gap_best>2": 0.12034011454270756,
+  "two_sided_normal_only>1": 1.5117177892554723
+ },
+ "reading_used": {
+  "z2": 95494,
+  "t2": 11015,
+  "z1": 5634,
+  "t1": 1701
+ },
+ "top10_trials_share_of_flags": 0.5076400679117148,
+ "median_flags_per_flagged_trial": 1.0,
+ "hr_checked": 9147,
+ "hr_log_asymmetric": 28,
+ "trial_model_odds_ratios": {
+  "C(sponsor, Treatment('Industry'))[T.Academic and other]": {
+   "or": 3.0612171400886177,
+   "lo": 2.251665373284188,
+   "hi": 4.1618308341723536,
+   "p": 9.369629654141979e-13
+  },
+  "C(sponsor, Treatment('Industry'))[T.Network and remaining]": {
+   "or": 1.4782522013081212,
+   "lo": 0.46148260208544256,
+   "hi": 4.735237169932823,
+   "p": 0.5105118395651295
+  },
+  "C(sponsor, Treatment('Industry'))[T.US federal]": {
+   "or": 1.4315282627303472,
+   "lo": 0.6581007718387331,
+   "hi": 3.1139200175530846,
+   "p": 0.3655942182348799
+  },
+  "year5": {
+   "or": 1.0307943503473012,
+   "lo": 0.8748025814844619,
+   "hi": 1.2146020315862398,
+   "p": 0.7171436855334822
+  },
+  "log2_n": {
+   "or": 1.360443528909815,
+   "lo": 1.264837192710047,
+   "hi": 1.4632765434316823,
+   "p": 1.237971788325462e-16
+  }
+ },
+ "analyses_per_trial": {
+  "Academic and other": 6.517630465444288,
+  "Industry": 14.612220205686631,
+  "Network and remaining": 5.162650602409639,
+  "US federal": 6.634920634920635
+ },
+ "structural": {
+  "nonpositive_ratio": 241,
+  "p_out_of_range": 75,
+  "ok": 36,
+  "limits_reversed": 1
+ },
+ "rank_set": {
+  "n": 3093,
+  "pct_gap>1": 5.108309085030714
+ }
+}

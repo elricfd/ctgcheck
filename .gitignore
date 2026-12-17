@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# derived, rebuilt by parse and audit
+data/analyses.csv.gz
+data/results.csv.gz

@@ -1,0 +1,13 @@
+scenario,reps,pct_gap_z_only>0,pct_gap>0,pct_gap>0.25,pct_gap>0.5,pct_gap>1,pct_gap>2,max_gap,pct_decision_discordant
+"OR Wald CI, Wald p",20000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"OR Wald CI, chi-square p",20000,6.465,4.83,0.13,0.0,0.0,0.0,0.498,0.365
+"OR Wald CI, Yates chi-square p",20000,74.21,72.645,2.345,0.05,0.0,0.0,0.695,2.64
+"OR Wald CI, Fisher exact p",20000,51.68,50.065,0.915,0.04,0.0,0.0,0.634,0.98
+"RR Wald CI, chi-square p",20000,19.915,15.43,1.2,0.31,0.025,0.0,1.664,1.89
+"RD Wald CI, chi-square p",20000,32.795,30.265,3.87,1.565,0.255,0.0,1.624,2.235
+"RD Wald CI, Fisher exact p",20000,72.775,71.01,6.49,2.035,0.32,0.0,1.718,2.995
+"MD t CI, t-test p",20000,3.58,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"MD pooled t CI, Welch p",20000,37.375,32.85,4.835,1.68,0.26,0.0,1.897,2.575
+"MD t CI, Wilcoxon p (normal data)",20000,69.845,64.67,9.15,0.99,0.04,0.0,1.365,3.705
+"MD t CI, Wilcoxon p (lognormal data)",20000,89.08,83.6,39.92,21.185,5.345,0.265,3.125,13.785
+"HR Cox Wald CI, log-rank p",4000,0.3,0.125,0.0,0.0,0.0,0.0,0.034,0.05

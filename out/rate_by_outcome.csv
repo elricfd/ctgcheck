@@ -1,0 +1,4 @@
+outcome,trials,analyses,flagged,pct,ci_lo,ci_hi,trials_flagged,pct_trials
+OTHER,406,3102,9,0.29,0.099,0.554,8,1.97
+PRIMARY,7733,20243,166,0.82,0.566,1.125,86,1.112
+SECONDARY,6358,90499,414,0.457,0.231,0.762,127,1.997

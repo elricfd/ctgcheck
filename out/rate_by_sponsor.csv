@@ -1,0 +1,5 @@
+sponsor,trials,analyses,flagged,pct,ci_lo,ci_hi,trials_flagged,pct_trials
+Academic and other,2127,13863,220,1.587,0.976,2.376,83,3.902
+Industry,6612,96616,354,0.366,0.163,0.638,111,1.679
+Network and remaining,166,857,5,0.583,0.0,1.525,3,1.807
+US federal,378,2508,10,0.399,0.116,0.831,7,1.852
