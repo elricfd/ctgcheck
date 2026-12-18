@@ -67,7 +67,7 @@ The threshold came from simulation, described next. Flagged analyses were then s
 
 ### Calibration by simulation
 
-Twelve scenarios simulate two-arm trials, take the interval from one standard method and the p-value from another, round as a registry entry would, and run the checker. Arm sizes run from 15 to 300 for binary outcomes and 4 to 80 for continuous ones, a deliberately harsh mix.
+Twelve scenarios simulate two-arm trials, take the interval from one standard method and the p-value from another, round as a registry entry would, and run the checker. Arm sizes run from 15 to 299 for binary outcomes, 4 to 79 for continuous ones and 20 to 299 for survival times, a deliberately harsh mix.
 
 | Interval and p-value source | Runs | Gap > 0.5 | Gap > 1 | Gap > 2 | Largest gap |
 |---|---:|---:|---:|---:|---:|
@@ -219,7 +219,7 @@ The download takes about 3 minutes (82 requests), the audit 1 to 2 minutes, the 
 | `out/headline_set.csv.gz` | all 113,844 headline analyses with gaps and tiers |
 | `out/review_labels.csv` | 40 hand-review labels with notes |
 | `out/key_numbers.json` | counts, tiers, diagnoses, sensitivity variants and the trial-level model |
-| `out/rate_by_*.csv` | flag rates by sponsor, phase, period, outcome type, estimate type and method |
+| `out/rate_by_*.csv` | flag rates overall and by sponsor, phase, period, outcome type, estimate type and method |
 | `out/calibration.csv` | the simulation table |
 
 skipped: comparison of flagged records with their publications, add when a second reviewer is available.
