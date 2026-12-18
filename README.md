@@ -14,9 +14,9 @@ Other findings:
 - No change over time. Odds ratio per five years of posting date 1.03 (0.87 to 1.21).
 - In 356 of the 589 flagged analyses the interval and the p-value disagree about significance at the interval's own level.
 - 86 trials have a flagged analysis on a primary outcome.
-- 28% of flagged analyses carry a p-value equal to a significance threshold (0.05, <0.05, 0.025), often beside an interval many standard errors from zero or centred on it. The threshold appears to have been typed where the p-value belongs.
+- 29% of flagged analyses (169 of 589) carry a p-value equal to a significance threshold, usually <0.05, 0.025 or 0.05, often beside an interval many standard errors from zero or centred on it. The threshold appears to have been typed where the p-value belongs.
 - A further 559 analyses in 177 trials are consistent only when the numbers are read on a scale other than the one the record declares (a ratio stored as a "mean difference", a percent ratio, a ratio stored as "log"). These are label errors and are not counted in the 589.
-- Across all 210,837 analyses that post an estimate with both limits, none has the estimate outside its interval and one has reversed limits, so the registry's entry checks catch those. Nothing ties the p-value to the interval.
+- Across all 210,837 analyses that post an estimate with both limits, none has the estimate outside its interval by more than rounding and one has reversed limits, so the registry's entry checks catch those. Nothing ties the p-value to the interval.
 
 The audit detects disagreement inside a record. It does not say which number is wrong, and it has not compared any record with its journal article.
 
@@ -92,7 +92,7 @@ The worst simulated rates (0.26 to 0.32%) are not far below the registry's 0.52%
 
 ### Hand review
 
-One analysis was drawn at random from each flagged trial, then 40 trials at random. The sample was drawn after the rules were final and a first exploratory sample had been discarded. I read the posted numbers and all free-text fields for each. Labels are in `out/review_labels.csv`.
+One analysis was drawn at random from each flagged trial, then 40 trials at random. The sample was drawn after the rules were final and a first exploratory sample had been discarded. The reviewer read the posted numbers and all free-text fields of each record. Labels are in `out/review_labels.csv`.
 
 | Label | Trials |
 |---|---:|
@@ -129,7 +129,7 @@ Industry trials post 14.6 checkable analyses each against 6.5 for academic spons
 
 ![Diagnosis](out/fig3_diagnosis.png)
 
-Threshold-like p-values make up 13% of the headline set and 29% of the flags. Their flag rate is 1.12% against 0.43% for other p-values.
+Threshold-like p-values make up 13% of the headline set and 29% of the flags, and their flag rate is 1.12% against 0.43% for other p-values. The figure shows 162 of those 169 flags; the other 7 are counted under a wrong sign or a repeated number.
 
 Examples, values as posted:
 
@@ -138,11 +138,11 @@ Examples, values as posted:
 | NCT04578886 | Primary | Mean difference 3.4 (2.3 to 4.4) | 0.22 | Interval is 6 standard errors from zero |
 | NCT00529373 | Secondary | LS mean difference -44.67 (-52.62 to -36.72) | 0.050 | Interval is 11 standard errors from zero |
 | NCT05120193 | Secondary | Mean difference -25.1 (-33.0 to -17.3) | 0.025 | p equals the one-sided alpha |
-| NCT02868034 | 30 analyses | for example -0.02 (-1.07 to 1.02) | 0.025 | All 48 analyses in the trial have p 0.025 |
+| NCT02868034 | 30 analyses | for example -0.02 (-1.07 to 1.02) | 0.025 | All 56 analyses in the record have p 0.025 |
 | NCT01995838 | Secondary | LS mean difference -29.34 (-40.75 to 17.93) | <0.0001 | Upper limit has lost its minus sign |
 | NCT00860470 | Secondary | Risk ratio 0.87 (0.81 to 0.93) | 0.87 | p repeats the estimate |
 | NCT04520607 | Secondary | Mean difference -4.86 (-9.36 to -0.35) | 0.35 | p repeats the upper limit |
-| NCT05237466 | Other | Slope 0.17 (-1.96 to 1.96) | .08 | Limits are the normal critical values |
+| NCT05237466 | Other | Slope .17 (-1.96 to 1.96) | .08 | Limits are the normal critical values |
 | NCT02566993 | Secondary | Hazard ratio 0.831 (0.693 to 0.996) | 0.3257 | Interval implies p near 0.045 |
 | NCT03982368 | 93 analyses | for example LS mean difference 17.3 (12.4 to 22.2) | 0.662 | Estimates look like arm means, p-values like tests of the difference |
 
@@ -172,7 +172,7 @@ The full list with identifiers, gaps and diagnoses is `out/flagged_analyses.csv`
 
 ## Reproduce
 
-On the Windows PC, from the project folder. The same commands work on Fedora or the Mac with `.venv/bin/python` in place of `.venv\Scripts\python`. Nothing waits for a password.
+Commands are for Windows PowerShell, run from the project folder. On Linux or macOS use `.venv/bin/python` in place of `.venv\Scripts\python`.
 
 ```powershell
 python -m venv .venv; .venv\Scripts\python -m pip install -r requirements.txt
@@ -218,6 +218,8 @@ The download takes about 3 minutes (82 requests), the audit 1 to 2 minutes, the 
 | `out/flagged_analyses.csv` | 589 flagged analyses |
 | `out/headline_set.csv.gz` | all 113,844 headline analyses with gaps and tiers |
 | `out/review_labels.csv` | 40 hand-review labels with notes |
-| `out/key_numbers.json` | every number quoted above |
+| `out/key_numbers.json` | counts, tiers, diagnoses, sensitivity variants and the trial-level model |
+| `out/rate_by_*.csv` | flag rates by sponsor, phase, period, outcome type, estimate type and method |
+| `out/calibration.csv` | the simulation table |
 
 skipped: comparison of flagged records with their publications, add when a second reviewer is available.

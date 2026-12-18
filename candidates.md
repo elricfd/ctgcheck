@@ -12,14 +12,14 @@ Searched 17 December 2026. Each row says what exists and what is missing. Entrie
 | 4 | Pure-Python Fine-Gray regression and Gray's test | `cmprsk` on PyPI wraps R through rpy2, last release 2023-08. lifelines, scikit-survival and statsmodels have none (code search). Two zero-star command-line repos appeared 12-13 December 2026, unreviewed. | A tested library checked against R `cmprsk` output. This is a revise-and-harden project. | Partly filled |
 | 5 | Python library for rebuilding patient-level data from published Kaplan-Meier curves (Guyot 2012) | R has IPDfromKM and reconstructKM. Python has a Streamlit app with the algorithm inside (KMDigitize, 1 star) and a zero-star command-line tool. | An importable, tested package. | Partly filled |
 
-Unverified lead, not counted: a web search reported R `epitools` archived from CRAN on 2026-11-30, with a note that some dates in the results looked inconsistent. Check the CRAN page before building on it.
+Lead, not counted: CRAN archived the R package `epitools` on 2026-11-30 because check issues were not corrected ([CRAN package page](https://cran.r-project.org/package=epitools), checked 18 December 2026).
 
 ## Why number 1
 
 - Data are public, structured and complete: one API, 81,514 studies with results, no scraping.
 - The question has a numerical answer that nobody has published for this source.
-- It needs no R, which this machine lacks, and no patient-level data.
-- Candidates 2 to 5 are software ports. Their value depends on adoption and on validation against R, which could not be run here.
+- It needs no R and no patient-level data.
+- Candidates 2 to 5 are software ports. Their value depends on adoption and on validation against R, which was not available for this work.
 
 ## Candidate 1 expanded
 
